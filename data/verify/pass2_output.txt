@@ -1,0 +1,83 @@
+                      n  mean  worst
+source                              
+CDC web page          3  0.04   0.33
+Census codebook       2  0.00   0.00
+Lebrun-Harris 2022    4 -0.16   0.26
+Leeb 2024 (CDC)      66 -0.11   0.49
+MCHB brief (unread)   3 -2.05   5.38
+Meng 2024             2 -0.11   0.16
+             source                               measure     years  published  ours   gap                                      note
+    Leeb 2024 (CDC)                              ever any      2016  25.300000 24.94 -0.36                                          
+    Leeb 2024 (CDC)                              ever any      2017  25.500000 25.59  0.09                                          
+    Leeb 2024 (CDC)                              ever any      2018  26.400000 26.08 -0.32                                          
+    Leeb 2024 (CDC)                              ever any      2019  26.100000 25.71 -0.39                                          
+    Leeb 2024 (CDC)                              ever any      2020  27.000000 26.62 -0.38                                          
+    Leeb 2024 (CDC)                              ever any      2021  27.700000 27.38 -0.32                                          
+       CDC web page                               Anxiety 2023-2024  11.000000 11.25  0.25               published as a whole number
+       CDC web page                            Depression 2023-2024   4.000000  4.20  0.20               published as a whole number
+       CDC web page          Behavior or conduct problems 2023-2024   8.000000  7.67 -0.33               published as a whole number
+          Meng 2024    ever any mental disorder, ages 2-8 2021-2022  19.000000 18.84 -0.16                                          
+          Meng 2024 current any mental disorder, ages 2-8 2021-2022  16.000000 15.94 -0.06                                          
+ Lebrun-Harris 2022                               Anxiety      2016   7.100000  6.85 -0.25 published before the 2024 data re-release
+ Lebrun-Harris 2022                               Anxiety      2020   9.200000  8.94 -0.26 published before the 2024 data re-release
+ Lebrun-Harris 2022                            Depression      2016   3.100000  3.05 -0.05 published before the 2024 data re-release
+ Lebrun-Harris 2022                            Depression      2020   4.000000  3.91 -0.09 published before the 2024 data re-release
+    Census codebook   Special health care need, ages 0-17      2016  18.960437 18.96 -0.00                                          
+    Census codebook   Special health care need, ages 0-17      2025  20.808207 20.81 -0.00                                          
+MCHB brief (unread)   Special health care need, ages 0-17 2017-2018  18.500000 18.36 -0.14                                          
+MCHB brief (unread)   Special health care need, ages 0-17 2019-2020  19.400000 18.76 -0.64                                          
+MCHB brief (unread)   Special health care need, ages 0-17 2022-2023  26.200000 20.82 -5.38                                          
+Leeb condition rows off by more than 0.15:
+         source                           measure years  published  ours   gap note
+Leeb 2024 (CDC)                          ever any  2016       25.3 24.94 -0.36     
+Leeb 2024 (CDC)                          ever any  2018       26.4 26.08 -0.32     
+Leeb 2024 (CDC)                          ever any  2019       26.1 25.71 -0.39     
+Leeb 2024 (CDC)                          ever any  2020       27.0 26.62 -0.38     
+Leeb 2024 (CDC)                          ever any  2021       27.7 27.38 -0.32     
+Leeb 2024 (CDC)                      ever Anxiety  2016        8.4  8.12 -0.28     
+Leeb 2024 (CDC)                      ever Anxiety  2018        9.7  9.53 -0.17     
+Leeb 2024 (CDC)                      ever Anxiety  2019       11.0 10.51 -0.49     
+Leeb 2024 (CDC)                      ever Anxiety  2020       10.7 10.41 -0.29     
+Leeb 2024 (CDC)                   ever Depression  2016        4.2  4.04 -0.16     
+Leeb 2024 (CDC)                         ever ADHD  2016        9.9  9.69 -0.21     
+Leeb 2024 (CDC)                         ever ADHD  2018        9.9  9.69 -0.21     
+Leeb 2024 (CDC) ever Behavior or conduct problems  2016        9.4  9.24 -0.16     
+Leeb 2024 (CDC) ever Behavior or conduct problems  2019        8.6  8.34 -0.26     
+Leeb 2024 (CDC) ever Behavior or conduct problems  2020        9.8  9.46 -0.34     
+Leeb 2024 (CDC)                       ever Autism  2019        3.3  3.09 -0.21     
+Leeb 2024 (CDC)          ever Developmental delay  2019        7.2  7.03 -0.17     
+Leeb 2024 (CDC)          ever Developmental delay  2021        7.4  7.14 -0.26     
+Leeb 2024 (CDC)  ever Speech or language disorder  2021        9.7  9.32 -0.38     
+Leeb 2024 (CDC)          ever Learning disability  2016        7.3  7.10 -0.20     
+Leeb 2024 (CDC)          ever Learning disability  2021        8.5  8.12 -0.38     
+
+NHIS, 2019-2020 to 2024-2025:
+                                                    indicator  early_years   late_years  early  late  change    low  high
+                                               Current asthma [2019, 2020] [2024, 2025]   6.40  6.40    0.00  -0.69  0.69
+             Daily feelings of worry, nervousness, or anxiety [2019, 2020] [2024, 2025]   5.50  5.40   -0.10  -0.90  0.70
+                     Delayed getting medical care due to cost [2019, 2020] [2024, 2025]   1.30  1.45    0.15  -0.18  0.48
+                                Difficulty status (composite) [2019, 2020] [2024, 2025]  41.60 46.15    4.55   2.92  6.18
+                                Disability status (composite) [2019, 2020] [2024, 2025]  11.15 11.50    0.35  -0.67  1.37
+                                                 Doctor visit [2019, 2020] [2024, 2025]  94.80 94.90    0.10  -0.66  0.86
+                            Ever having a learning disability [2019, 2020] [2024, 2025]   7.60  9.00    1.40   0.54  2.26
+                                           Ever having asthma [2019, 2020] [2024, 2025]   9.95  9.50   -0.45  -1.32  0.42
+         Ever having attention-deficit/hyperactivity disorder [2019, 2020] [2024, 2025]   9.55 12.10    2.55   1.58  3.52
+                                   Fair or poor health status [2019, 2020] [2024, 2025]   2.45  2.15   -0.30  -0.75  0.15
+                                    Has a usual place of care [2019, 2020] [2024, 2025]  97.35 96.50   -0.85  -1.37 -0.33
+      Missing 11 or more school days due to illness or injury [2019, 2020] [2024, 2025]   4.25  6.35    2.10   1.37  2.83
+                                  Prescription medication use [2019, 2020] [2024, 2025]  36.25 41.05    4.80   3.34  6.26
+                             Receipt of influenza vaccination [2019, 2020] [2024, 2025]  52.80 42.75  -10.05 -11.67 -8.43
+                  Receive services for mental health problems [2019, 2020] [2024, 2025]   5.30  6.75    1.45   0.75  2.15
+   Receiving special education or early intervention services [2019, 2020] [2024, 2025]   8.85 11.05    2.20   1.34  3.06
+             Two or more hospital emergency department visits [2019, 2020] [2024, 2025]   5.70  5.55   -0.15  -0.83  0.53
+Two or more urgent care center or retail health clinic visits [2019, 2020]       [2025]  11.25 10.90   -0.35  -1.48  0.78
+                               Uninsured at time of interview [2019, 2020] [2024, 2025]   5.05  5.20    0.15  -0.67  0.97
+                                          Well child check-up [2019, 2020] [2024, 2025]  92.75 93.25    0.50  -0.40  1.40
+
+NSCH over the same window, ages 3-17:
+Asthma                             8.30   7.96 -0.33 (-0.92 to +0.25)
+ADHD                               8.86  11.61 +2.75 (+2.15 to +3.34)
+Learning disability                6.97   8.24 +1.27 (+0.72 to +1.83)
+Needs prescription medicine       14.61  16.30 +1.70 (+1.00 to +2.39)
+Any chronic condition             28.85  32.34 +3.49 (+2.52 to +4.46)
+Special health care need          20.91  23.95 +3.04 (+2.22 to +3.87)

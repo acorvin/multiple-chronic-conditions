@@ -1,0 +1,27 @@
+measure,change,low,high,verdict,choice
+Any chronic condition,3.2034478070842027,2.133120949835067,4.273774664333338,Rose,as written
+Any physical condition,-1.3996733223860822,-2.1901923825825635,-0.609154262189601,Fell,as written
+Any developmental or mental health condition,5.060329074795995,4.105732703176465,6.014925446415524,Rose,as written
+Special health care need,2.9922987385764444,2.0698781924675265,3.9147192846853622,Rose,as written
+Limited by health,-0.405286451604737,-0.831683267878405,0.02111036466893096,No clear change,as written
+Two or more conditions,3.3225801845561556,2.49826813233917,4.146892236773142,Rose,as written
+Any chronic condition,3.6268740994572504,2.5175725198668744,4.736175679047626,Rose,only children who answered every item
+Any physical condition,-1.3906463465393024,-2.201892022727633,-0.5794006703509719,Fell,only children who answered every item
+Any developmental or mental health condition,5.40211567826767,4.420914773227427,6.383316583307913,Rose,only children who answered every item
+Two or more conditions,3.6237616867328235,2.763645162212251,4.483878211253396,Rose,only children who answered every item
+Any chronic condition,3.1578562166991873,2.0903491212894547,4.22536331210892,Rose,every unanswered item counted as no
+Any physical condition,-1.3990098314286818,-2.188537009598298,-0.6094826532590657,Fell,every unanswered item counted as no
+Any developmental or mental health condition,5.026653431153168,4.0738019018564895,5.979504960449846,Rose,every unanswered item counted as no
+Two or more conditions,3.2926163106867214,2.4709245048447768,4.114308116528666,Rose,every unanswered item counted as no
+Any chronic condition,3.2034478070842027,2.133120949835067,4.273774664333338,Rose,2020 and 2021 left out of the trend
+Any physical condition,-1.3996733223860822,-2.1901923825825635,-0.609154262189601,Fell,2020 and 2021 left out of the trend
+Any developmental or mental health condition,5.060329074795995,4.105732703176465,6.014925446415524,Rose,2020 and 2021 left out of the trend
+Special health care need,2.9922987385764444,2.0698781924675265,3.9147192846853622,Rose,2020 and 2021 left out of the trend
+Limited by health,-0.405286451604737,-0.831683267878405,0.02111036466893096,No clear change,2020 and 2021 left out of the trend
+Two or more conditions,3.3225801845561556,2.49826813233917,4.146892236773142,Rose,2020 and 2021 left out of the trend
+Any chronic condition,3.789528921730394,2.6994746666675056,4.8795831767932825,Rose,held to the 2016-2017 mix of children
+Any physical condition,-1.248682705113005,-2.0544279358910584,-0.44293747433495156,Fell,held to the 2016-2017 mix of children
+Any developmental or mental health condition,5.688293488279676,4.71105827796262,6.665528698596733,Rose,held to the 2016-2017 mix of children
+Special health care need,3.433017588928884,2.4897693049311784,4.37626587292659,Rose,held to the 2016-2017 mix of children
+Limited by health,-0.16424062011306928,-0.6135622185147704,0.28508097828863194,No clear change,held to the 2016-2017 mix of children
+Two or more conditions,4.006131672620647,3.154378157365159,4.8578851878761355,Rose,held to the 2016-2017 mix of children

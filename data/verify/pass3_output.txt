@@ -1,0 +1,59 @@
+measure                                Any chronic condition  Any developmental or mental health condition  Any physical condition  Limited by health  Special health care need  Two or more conditions
+choice                                                                                                                                                                                                 
+2020 and 2021 left out of the trend                     3.20                                          5.06                   -1.40              -0.41                      2.99                    3.32
+as written                                              3.20                                          5.06                   -1.40              -0.41                      2.99                    3.32
+every unanswered item counted as no                     3.16                                          5.03                   -1.40                NaN                       NaN                    3.29
+held to the 2016-2017 mix of children                   3.79                                          5.69                   -1.25              -0.16                      3.43                    4.01
+only children who answered every item                   3.63                                          5.40                   -1.39                NaN                       NaN                    3.62
+measure                               Any chronic condition Any developmental or mental health condition Any physical condition Limited by health Special health care need Two or more conditions
+choice                                                                                                                                                                                           
+2020 and 2021 left out of the trend                    Rose                                         Rose                   Fell   No clear change                     Rose                   Rose
+as written                                             Rose                                         Rose                   Fell   No clear change                     Rose                   Rose
+every unanswered item counted as no                    Rose                                         Rose                   Fell               NaN                      NaN                   Rose
+held to the 2016-2017 mix of children                  Rose                                         Rose                   Fell   No clear change                     Rose                   Rose
+only children who answered every item                  Rose                                         Rose                   Fell               NaN                      NaN                   Rose
+
+leave one condition out:
+                                              smallest  largest   low  high
+measure                                                                    
+Any chronic condition                             2.05     4.35  1.00  5.35
+Any developmental or mental health condition      3.68     5.27  2.76  6.22
+Any physical condition                           -1.51    -0.50 -2.29 -0.00
+
+2022 step:
+                                     measure     2016-17 to 2020-21     2022-23 to 2024-25           2021 to 2022        slope_with_step                   step
+                       Any chronic condition +0.23 (-0.86 to +1.32) +0.98 (+0.10 to +1.86) +1.95 (+0.69 to +3.20) +0.14 (-0.13 to +0.41) +2.13 (+0.62 to +3.63)
+                      Any physical condition -1.38 (-2.20 to -0.57) +0.62 (+0.02 to +1.23) -0.45 (-1.35 to +0.46) -0.19 (-0.47 to +0.10) -0.08 (-1.64 to +1.48)
+Any developmental or mental health condition +1.53 (+0.58 to +2.48) +0.86 (+0.05 to +1.67) +2.41 (+1.28 to +3.54) +0.38 (+0.16 to +0.60) +2.15 (+0.92 to +3.38)
+                    Special health care need +0.52 (-0.41 to +1.46) +0.86 (+0.09 to +1.63) +1.54 (+0.44 to +2.64) +0.13 (-0.22 to +0.48) +1.92 (-0.04 to +3.87)
+                           Limited by health -0.96 (-1.38 to -0.55) +0.10 (-0.23 to +0.44) +0.47 (+0.03 to +0.91) -0.14 (-0.27 to -0.02) +0.77 (+0.11 to +1.44)
+                      Two or more conditions +1.10 (+0.29 to +1.91) +0.90 (+0.20 to +1.60) +1.59 (+0.63 to +2.54) +0.29 (+0.07 to +0.50) +1.10 (-0.10 to +2.30)
+
+cerebral palsy:
+ year  percent    se  cases     n  unanswered
+ 2016    0.364 0.057    157 43100       0.423
+ 2017    0.335 0.059     77 18596       0.327
+ 2018    0.349 0.067    100 26460       0.421
+ 2019    0.254 0.043     84 25865       0.381
+ 2020    0.286 0.049    117 37273       0.340
+ 2021    0.316 0.050    134 41981       0.460
+ 2022    0.283 0.065    134 45208       0.605
+ 2023    0.282 0.046    127 45410       0.619
+ 2024    0.262 0.039    121 44692       0.726
+ 2025    0.156 0.023    100 39209       0.945
+trend without () -0.0201 0.0023
+trend without (2025,) -0.0092 0.1981
+2016-17 to 2023-24: -0.078 +/- 0.1
+
+group contrasts:
+                 measure                          contrast  difference    low  high     p     q
+   Any chronic condition                  Girls minus Boys       2.304  0.167 4.442 0.035 0.069
+   Any chronic condition                 White minus Black       5.641  1.911 9.371 0.003 0.030
+   Any chronic condition              White minus Hispanic       2.416 -0.596 5.427 0.116 0.193
+   Any chronic condition 400% or more minus Under 100% FPL       4.518  1.076 7.960 0.010 0.034
+   Any chronic condition                   12-17 minus 3-5       1.130 -1.651 3.912 0.426 0.477
+Special health care need                  Girls minus Boys       0.745 -1.101 2.592 0.429 0.477
+Special health care need                 White minus Black       3.826  0.313 7.338 0.033 0.069
+Special health care need              White minus Hispanic       1.110 -1.374 3.594 0.381 0.477
+Special health care need 400% or more minus Under 100% FPL       4.201  1.189 7.214 0.006 0.031
+Special health care need                   12-17 minus 3-5      -0.157 -2.497 2.182 0.895 0.895

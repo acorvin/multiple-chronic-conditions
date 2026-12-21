@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page samples: more children living with a chronic illness</title>
+<style>
+  :root { --sepia:#a8793a; --rose:#c06a85; --slate:#3f6c96; --ink:#1f1d1b; --soft:#6d6761; --line:#d9d4ce; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#fff; color:var(--ink); font-family:"Geist",system-ui,sans-serif; font-size:16px; line-height:1.55; }
+  main { max-width:820px; margin:0 auto; padding:40px 20px 80px; }
+  h1 { font-weight:400; font-size:30px; line-height:1.2; margin:0 0 8px; }
+  h2 { font-weight:400; font-size:23px; margin:0 0 6px; }
+  p { margin:0 0 14px; max-width:660px; }
+  .soft { color:var(--soft); font-size:14px; }
+  nav { display:flex; flex-wrap:wrap; gap:8px; margin:24px 0 30px; }
+  button { font:inherit; font-size:14px; background:#fff; color:var(--ink); border:0.5px solid var(--line); border-radius:999px; padding:7px 14px; cursor:pointer; }
+  button[aria-pressed="true"] { border-color:var(--ink); }
+  button:focus-visible { outline:2px solid var(--slate); outline-offset:2px; }
+  section { display:none; border-top:0.5px solid var(--line); padding-top:26px; }
+  section.on { display:block; }
+  svg { display:block; width:100%; height:auto; overflow:visible; }
+  svg text { font-family:inherit; font-size:13px; fill:var(--ink); }
+  svg .muted { fill:var(--soft); }
+  /* sample 1 */
+  .words { font-size:19px; line-height:1.9; margin:14px 0 10px; }
+  .word { font:inherit; font-size:inherit; border:0; border-radius:0; padding:0 1px; border-bottom:1px solid var(--slate); margin-right:2px; }
+  .word[aria-pressed="true"] { border-color:var(--slate); }
+  .word.mind[aria-pressed="true"] { border-color:var(--rose); }
+  .word[aria-pressed="false"] { color:#a59f98; text-decoration:line-through; text-decoration-thickness:0.5px; border-bottom-color:transparent; }
+  .presets { display:flex; flex-wrap:wrap; gap:8px; margin:6px 0 22px; }
+  .answer { display:flex; flex-wrap:wrap; gap:34px; align-items:baseline; margin:10px 0 6px; }
+  .big { font-size:56px; font-weight:300; line-height:1; font-variant-numeric:tabular-nums; }
+  /* sample 3 */
+  .ask { margin:22px 0; }
+  .ask .label { font-size:19px; }
+  footer { display:flex; justify-content:space-between; gap:20px; border-top:0.5px solid var(--line); margin-top:44px; padding-top:10px; font-size:12px; color:var(--soft); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Chronic conditions in US children: three presentations</h1>
+  <p class="soft">Working samples using survey estimates for ages 3 to 17, comparing 2016 and 2017 with 2024 and 2025.</p>
+  <nav aria-label="Samples">
+    <button data-s="s1" aria-pressed="true">1. Case definition</button>
+    <button data-s="s2" aria-pressed="false">2. Multiple conditions</button>
+    <button data-s="s3" aria-pressed="false">3. Care needs</button>
+  </nav>
+
+  <section id="s1" class="on">
+    <h2>Prevalence under different case definitions</h2>
+    <p>An estimate of how many children have a chronic condition depends on which conditions the definition includes. Select or deselect a condition, and prevalence is recalculated from the survey records using the same weights and rules as the study.</p>
+    <div class="words" id="words"></div>
+    <div class="presets" id="presets"></div>
+    <div class="answer">
+      <div><div class="big" id="then"></div><div class="soft">2016 and 2017</div></div>
+      <div><div class="big" id="now"></div><div class="soft">2024 and 2025</div></div>
+    </div>
+    <p id="said" aria-live="polite"></p>
+    <svg id="trace" viewBox="0 0 760 190" role="img" aria-label="Share of children with at least one chosen condition, by year"></svg>
+    <p class="soft">Slate underline: physical condition. Rose underline: developmental or mental health condition. Point estimates only; confidence intervals are not shown, so small differences should not be interpreted as change.</p>
+  </section>
+
+  <section id="s2">
+    <h2>The net increase is among children with multiple conditions</h2>
+    <p>Prevalence of exactly one of the eighteen conditions was essentially unchanged, at 15.0% and 14.9%, while prevalence of two or more rose from 14.1% to 17.5%.</p>
+    <svg id="pair" viewBox="0 0 760 210" role="img" aria-label="Share of children with exactly one condition and with two or more, by year"></svg>
+    <p style="margin-top:30px">Select a condition to see which others are reported alongside it. Line weight is proportional to the share of children with the selected condition who also have the second.</p>
+    <p id="company" aria-live="polite"></p>
+    <svg id="arcs" role="img" aria-label="Conditions reported alongside the chosen condition"></svg>
+    <p class="soft">Percentages are for 2024 and 2025. Some developmental conditions co-occur by their nature, and each survey year samples different children, so these figures describe co-occurrence and cannot show how conditions develop in one child.</p>
+  </section>
+
+  <section id="s3">
+    <h2>Care needs associated with chronic health conditions</h2>
+    <p>The survey screens for needs that arise from a health condition that has lasted, or is expected to last, at least 12 months. Line length is proportional to the estimated number of children.</p>
+    <div class="presets">
+      <button data-when="then" aria-pressed="false">2016 and 2017</button>
+      <button data-when="now" aria-pressed="true">2024 and 2025</button>
+    </div>
+    <div id="asks"></div>
+    <p class="soft">Categories overlap. A dashed segment marks a difference that does not meet the threshold the study sets for a change.</p>
+  </section>
+
+  <footer><span>Source: National Survey of Children's Health, 2016 to 2025</span><span>alexcorvin.io</span></footer>
+</main>
+<script src="data.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const NS = "http://www.w3.org/2000/svg";
+const el = (parent, tag, attrs = {}, text) => {
+  const node = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
+  if (text !== undefined) node.textContent = text;
+  parent.appendChild(node);
+  return node;
+};
+const SLATE = "#3f6c96", ROSE = "#c06a85", SEPIA = "#a8793a", INK = "#1f1d1b", LINE = "#d9d4ce";
+const mind = (name) => !DATA.physical.includes(name);
+const inline = (name) => name === "ADHD" || name.startsWith("Down") || name.startsWith("Tourette") ? name : name[0].toLowerCase() + name.slice(1);
+
+document.querySelectorAll("nav button").forEach((b) => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach((o) => o.setAttribute("aria-pressed", o === b));
+  document.querySelectorAll("section").forEach((s) => s.classList.toggle("on", s.id === b.dataset.s));
+});
+
+/* Sample 1 */
+const chosen = new Set(DATA.names);
+const ones = (x) => { let c = 0; while (x) { x &= x - 1; c++; } return c; };
+function share(year) {
+  let mask = 0;
+  DATA.names.forEach((n, i) => { if (chosen.has(n)) mask |= 1 << i; });
+  let yes = 0, no = 0;
+  for (const [y, gap, w] of DATA.patterns[year]) {
+    if (y & mask) yes += w;
+    else if (ones(gap & mask) <= 2) no += w;
+  }
+  return 100 * yes / (yes + no);
+}
+function drawOne() {
+  const series = DATA.years.map(share);
+  const svg = $("trace");
+  svg.innerHTML = "";
+  const then = (series[0] + series[1]) / 2, now = (series[8] + series[9]) / 2;
+  const empty = chosen.size === 0;
+  $("then").textContent = empty ? "0%" : then.toFixed(1) + "%";
+  $("now").textContent = empty ? "0%" : now.toFixed(1) + "%";
+  const gap = now - then;
+  $("said").textContent = empty ? "No conditions are selected." :
+    `Under a definition with ${chosen.size === 1 ? "this one condition" : "these " + chosen.size + " conditions"}, prevalence in 2024 and 2025 ` +
+    (Math.abs(gap) < 0.05 ? "equals that in 2016 and 2017." : `is ${Math.abs(gap).toFixed(1)} percentage points ${gap > 0 ? "higher" : "lower"} than in 2016 and 2017.`);
+  if (empty) return;
+  const top = Math.max(...series) * 1.25;
+  const x = (i) => 30 + i * 78, y = (v) => 160 - (v / top) * 140;
+  el(svg, "line", { x1: 20, x2: 745, y1: 160, y2: 160, stroke: LINE, "stroke-width": 0.5 });
+  el(svg, "path", { d: series.map((v, i) => `${i ? "L" : "M"}${x(i)},${y(v)}`).join(""), fill: "none", stroke: INK, "stroke-width": 0.9 });
+  series.forEach((v, i) => {
+    el(svg, "circle", { cx: x(i), cy: y(v), r: 2, fill: INK });
+    el(svg, "text", { x: x(i), y: 180, "text-anchor": "middle", class: "muted" }, DATA.years[i]);
+  });
+}
+function words() {
+  const box = $("words");
+  box.innerHTML = "";
+  DATA.names.forEach((name) => {
+    const b = document.createElement("button");
+    b.className = "word" + (mind(name) ? " mind" : "");
+    b.textContent = inline(name);
+    b.setAttribute("aria-pressed", chosen.has(name));
+    b.onclick = () => { chosen.has(name) ? chosen.delete(name) : chosen.add(name); b.setAttribute("aria-pressed", chosen.has(name)); drawOne(); };
+    box.append(b, " ");
+  });
+}
+const PRESETS = {
+  "All 18 conditions": DATA.names,
+  "Physical conditions": DATA.physical,
+  "Developmental and mental health conditions": DATA.names.filter(mind),
+  "Excluding anxiety and ADHD": DATA.names.filter((n) => n !== "Anxiety" && n !== "ADHD"),
+};
+Object.entries(PRESETS).forEach(([label, list]) => {
+  const b = document.createElement("button");
+  b.textContent = label;
+  b.onclick = () => { chosen.clear(); list.forEach((n) => chosen.add(n)); words(); drawOne(); };
+  $("presets").append(b);
+});
+words();
+drawOne();
+
+/* Sample 2 */
+(function pair() {
+  const svg = $("pair");
+  const one = DATA.counts["Exactly one"], two = DATA.counts["Two or more conditions"];
+  const x = (i) => 50 + i * 68, y = (v) => 180 - ((v - 10) / 10) * 160;
+  [[one, SLATE, "one condition"], [two, ROSE, "two or more"]].forEach(([values, color, label]) => {
+    el(svg, "path", { d: values.map((v, i) => `${i ? "L" : "M"}${x(i)},${y(v)}`).join(""), fill: "none", stroke: color, "stroke-width": 1 });
+    values.forEach((v, i) => el(svg, "circle", { cx: x(i), cy: y(v), r: 2, fill: color }));
+    el(svg, "text", { x: x(9) + 12, y: y(values[9]) + 4 }, label);
+  });
+  [10, 15, 20].forEach((v) => {
+    el(svg, "line", { x1: 40, x2: x(9), y1: y(v), y2: y(v), stroke: LINE, "stroke-width": 0.5 });
+    el(svg, "text", { x: 4, y: y(v) + 4, class: "muted" }, v + "%");
+  });
+  DATA.years.forEach((year, i) => el(svg, "text", { x: x(i), y: 202, "text-anchor": "middle", class: "muted" }, year));
+})();
+let picked = "Asthma";
+function arcs() {
+  const svg = $("arcs");
+  svg.innerHTML = "";
+  const row = 30, narrow = window.innerWidth < 560, left = narrow ? 250 : 300, bend = narrow ? 0.3 : 0.75, height = DATA.names.length * row;
+  svg.setAttribute("viewBox", `0 0 ${narrow ? 400 : 760} ${height}`);
+  const at = (i) => i * row + row / 2;
+  const from = DATA.names.indexOf(picked), info = DATA.together[picked];
+  DATA.names.forEach((name, i) => {
+    if (i === from) return;
+    const v = info.now.with[name];
+    if (v < 1) return;
+    const reach = left + 40 + Math.abs(at(i) - at(from)) * bend;
+    el(svg, "path", { d: `M${left},${at(from)} C${reach},${at(from)} ${reach},${at(i)} ${left},${at(i)}`, fill: "none",
+      stroke: mind(name) ? ROSE : SLATE, "stroke-width": 0.4 + v / 9, opacity: 0.8 });
+  });
+  DATA.names.forEach((name, i) => {
+    const g = el(svg, "g", { tabindex: 0, role: "button", "aria-label": name, style: "cursor:pointer" });
+    el(g, "rect", { x: 0, y: i * row, width: left, height: row, fill: "transparent" });
+    const v = i === from ? null : info.now.with[name];
+    const t = el(g, "text", { x: left - 62, y: at(i) + 4, "text-anchor": "end" }, name);
+    if (v !== null) el(g, "text", { x: left - 14, y: at(i) + 4, "text-anchor": "end", class: v < 5 ? "muted" : "" }, v < 1 ? "<1%" : Math.round(v) + "%");
+    if (i === from) t.setAttribute("style", "text-decoration:underline;text-underline-offset:4px");
+    el(g, "circle", { cx: left, cy: at(i), r: i === from ? 4 : 2, fill: i === from ? INK : mind(name) ? ROSE : SLATE });
+    g.onclick = () => { picked = name; arcs(); };
+    g.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); picked = name; arcs(); svg.querySelector(`[aria-label="${name}"]`).focus(); } };
+  });
+  const few = info.now.n < 200 || info.then.n < 200;
+  $("company").textContent = `Among children with ${inline(picked)}, ${Math.round(info.now.any)}% had at least one other of the eighteen conditions in 2024 and 2025, compared with ${Math.round(info.then.any)}% in 2016 and 2017.` +
+    (few ? " These estimates rest on a small number of reports and are imprecise." : "");
+}
+arcs();
+
+/* Sample 3 */
+const LABEL = {
+  "Needs counseling or treatment": "need counseling or treatment",
+  "Uses more services than most": "use more medical, mental health or educational services than is usual",
+  "Needs special therapy": "need physical, occupational or speech therapy",
+  "Needs prescription medicine": "need prescription medicine",
+  "Limited in ability to do things": "are limited in activities other children their age can do",
+  "Special health care need": "meet at least one of these criteria",
+};
+let when = "now";
+const ORDER = [...DATA.asks].sort((a, b) => (b.nowM - b.thenM) - (a.nowM - a.thenM));
+ORDER.sort((a, b) => (a.name === "Special health care need") - (b.name === "Special health care need"));
+const rows = ORDER.map((a) => {
+  const div = document.createElement("div");
+  div.className = "ask";
+  div.innerHTML = `<div class="label"></div>`;
+  const svg = document.createElementNS(NS, "svg");
+  svg.setAttribute("viewBox", "0 0 760 22");
+  div.append(svg);
+  $("asks").append(div);
+  const x = (m) => (m / 15) * 750;
+  el(svg, "line", { x1: 0, x2: x(a.thenM), y1: 8, y2: 8, stroke: INK, "stroke-width": 1 });
+  el(svg, "line", { x1: x(a.thenM), x2: x(a.thenM), y1: 2, y2: 14, stroke: INK, "stroke-width": 0.5 });
+  const added = el(svg, "line", { x1: x(a.thenM), y1: 8, y2: 8, stroke: ROSE, "stroke-width": 2.2 });
+  if (a.verdict !== "Rose") added.setAttribute("stroke-dasharray", "3 3");
+  return { a, div, added, x };
+});
+function asks() {
+  rows.forEach(({ a, div, added, x }) => {
+    added.setAttribute("x2", x(when === "now" ? a.nowM : a.thenM));
+    const m = when === "now" ? a.nowM : a.thenM;
+    const more = a.nowM - a.thenM;
+    div.querySelector(".label").textContent = `${m.toFixed(1)} million ${LABEL[a.name]}`;
+    if (when === "now") {
+      const note = document.createElement("span");
+      note.className = "soft";
+      note.textContent = a.verdict === "Rose" ? `  +${more.toFixed(1)} million` : "  no clear change";
+      div.querySelector(".label").append(note);
+    }
+  });
+}
+document.querySelectorAll("[data-when]").forEach((b) => b.onclick = () => {
+  when = b.dataset.when;
+  document.querySelectorAll("[data-when]").forEach((o) => o.setAttribute("aria-pressed", o === b));
+  asks();
+});
+asks();
+</script>
+</body>
+</html>

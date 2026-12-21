@@ -1,0 +1,4 @@
+yearly: 20 figures, largest gap 0.0005 points
+any other: 36 figures, largest gap 0.0005 points
+pairs: 289 figures, largest gap 0.0050 points
+all page figures reproduced

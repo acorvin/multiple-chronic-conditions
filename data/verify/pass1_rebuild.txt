@@ -1,0 +1,12 @@
+rows in each full file: {2016: 50212, 2017: 21599, 2018: 30530, 2019: 29433, 2020: 42777, 2021: 50892, 2022: 54103, 2023: 55162, 2024: 51375, 2025: 45139}
+yearly cells compared: 300 of 300
+largest percent gap (points): 7.105427357601002e-15
+n and case counts identical: True
+standard error ratio bootstrap/linearized: median 0.997, 5th 0.947, 95th 1.041, min 0.92, max 1.08
+measures compared: 30 of 30 | verdicts file rows: 30
+largest change gap: 1.4210854715202004e-14
+verdicts identical: 30 of 30
+largest q ratio: 1.0539735014281137 smallest: 0.8987807673668389
+Empty DataFrame
+Columns: [measure, change_check, change_study, q_check, q_study, verdict_check, verdict_study]
+Index: []
